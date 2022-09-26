@@ -1,8 +1,3 @@
-Here is where I will put my default formatting for each entry 
-<br>
-<br>
-
-
 ***
 _**9/21/22 Entry 3 Tech-Journal**_
 ***
@@ -15,6 +10,15 @@ In this lab I set up dhcp01, I started by configuring the network adapter with n
 <br>
 Next I set up an administrator, I started by creating a user with the command "useradd" and then "passwd" to set a password, finally the command to elevate the account to admin, "usermod - aG wheel david" 
 <br>
+<br>
+Next I added dhcp to the dns records THIS IS IMPORTANT TO DO FOR ALL DEVICES. Server manager - tools - DNS - Forward lookup zones - david.local - right click - add new host, put in ip address and hostname :)
+<br>
+<br>
+**How to use SSH:** next I used ssh to connect a shell in wks01 to a shell in dhcp01. I did this by typing the command ssh david@dhcp01-david and then typing yes when prompted. 
+<br>
+<br>
+
+
 ***
 **Save for later**
 <br>
@@ -26,6 +30,14 @@ passwd (user)- creates a password for user
 <br>
 usermod -aG wheel (user) - elevates user to administrator 
 <br>
+<br>
+**DNS RECORD** Server manager - tools - DNS - Forward lookup zones - david.local - right click - add new host, put in ip address and hostname :)
+<br>
+<br>
+**HOW TO USE SSH** ssh david@dhcp01-david
+<br>
+<br>
+command history in linux is stored in .bash_history in the ~ directory
 
 ***
 ---David Morgan---
