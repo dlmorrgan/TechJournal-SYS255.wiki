@@ -17,8 +17,21 @@ Next I added dhcp to the dns records THIS IS IMPORTANT TO DO FOR ALL DEVICES. Se
 **How to use SSH:** next I used ssh to connect a shell in wks01 to a shell in dhcp01. I did this by typing the command ssh david@dhcp01-david and then typing yes when prompted. 
 <br>
 <br>
-
-
+**_Required portion: 3 Linux Commands_**
+<br>
+**locate**
+<br>
+Locate searches for files from the command line, like a search bar in windows. You can use the -i argument to make it case insensitive, and example use is locate -i document.txt
+<br>
+<br>
+**df**
+<br>
+df gives the user a readout of the available storage left on the system. -m argument if you want it in mb instead of kb (you do)
+<br>
+<br>
+**du**
+<br>
+du works similarly to df however instead of the whole disk, it lets you select a directory. 
 ***
 **Save for later**
 <br>
