@@ -4,7 +4,7 @@ Here is where I will put my default formatting for each entry
 
 
 ***
-_**9/26/22 Entry x Tech-Journal**_
+_**9/26/22 Entry 4 Tech-Journal**_
 ***
 
 **Lab 4 - Lab04 - DHCP**
@@ -27,6 +27,12 @@ This next part took forever, but I found online the commands to enter into the d
 <br>
 
 ***
-
+(Technically entry 5)
+<br>
+<br>
+In order to disable root login, you must navigate in Linux to /etc/ssh/sshd_config in there you can edit the line "PermitRootLogin yes" to no, (or in my case add it in the first place) then finally use systemctl restart sshd to restart ssh. try to sudo -i then type [cat /var/log/secure | grep "not met"]
+<br>
+<br>
+Next question was  
 ***
 ---David Morgan---
