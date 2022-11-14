@@ -7,7 +7,7 @@ Here is where I will put my default formatting for each entry
 _**11/10/22 Entry 7 Tech-Journal**_
 ***
 
-**Apache Lab**
+**Apache Lab/ Configuring CentOS**
 <br>
 <br>
 In this lab I began to set up an apache web server. 
@@ -58,6 +58,53 @@ give sudo with "usermod -aG wheel david"
 <br>
 <br>
 
+Finally I needed to **add the system to my domain**
+
+<br>
+
+I did this by using the command "**sudo realm join --user=david.morgan-adm david.local**"
+
+<br>
+<br>
+Next was the forward and reverse lookup zones. This is something the DNS server uses to resolve hostnames and IP addresses. 
+<br>
+I did this by going to AD01 and manuvering to tools/DNS/ad02-david/forward_lookup_zones/david.local then right click add new host, and input hostname and IP address
+<br>
+
+**Remember to then right click, properties, and remove and hit apply on update PTR record. No idea but its important**
+
+<br>
+<br>
+Test this by pinging web01-david
+<br>
+<br>
+
+**SSH**
+
+<br>
+ssh allows for potential weak points. It is important to disallow root SSH as it is a security flaw because of the root user. It is our job to remove that through a config document found in /etc/ssh/sshd_config 
+<br>
+
+**(If the file is not there, try ssh into the box and do something while elevated)**
+
+<br>
+Change the flag PermitRootLogin yes to no, and remove the # as it is a comment 
+<br>
+Writeout the file, then restart ssh with "systemctl restart ssh" but I just typed "reboot" because I was not sure if it was ssh or sshd :p
+<br>
+<br>
+
+
+
+***
+
+Done with basic config for CentOS
+<br>
+<br>
+
+**Setting up APACHE**
+I would love to have continued but my environment got wiped before I could finish
+<br>
 <br>
 
 ***
