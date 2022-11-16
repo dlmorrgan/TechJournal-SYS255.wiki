@@ -61,6 +61,10 @@ give sudo with "usermod -aG wheel david"
 Finally I needed to **add the system to my domain**
 
 <br>
+Preinstall "yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y"
+<br>
+
+<br>
 
 I did this by using the command "**sudo realm join --user=david.morgan-adm david.local**"
 
