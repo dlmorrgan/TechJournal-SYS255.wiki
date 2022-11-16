@@ -32,7 +32,7 @@ With nano I changed the file to configure to a static IP address and added the l
 <br>
 NETMASK=255.255.255.0
 <br>
-GATEWAY1=10.0.5.2
+GATEWAY=10.0.5.2
 <br>
 DNS1=10.0.5.6_**
 
